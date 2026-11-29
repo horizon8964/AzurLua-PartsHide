@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "version": "0.8.4",
+  "result": "PASS",
+  "tests": [
+    "core mesh and grouping fixture",
+    "editor camera/input/freeze/preset fixture",
+    "Chinese names fixture",
+    "per-character/per-outfit persistence and atomic preset fixture",
+    "earlier local manual editing and preset validation"
+  ],
+  "compatibility": "Windows x64; Chinese game client; other clients and character-specific component granularity unverified"
+}

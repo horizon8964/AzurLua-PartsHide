@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "title": "PartsHide · 通用部件编辑",
+  "description": "F10 打开当前角色的部件编辑器。左键浅蓝选中；右键切换显隐，显示浅绿、隐藏浅橙。按角色和装扮保存。下方固定复选框是小玉桃兔绮乐的兼容精细设置。",
+  "fields": [
+    {
+      "key": "editor_hotkey",
+      "type": "hotkey",
+      "label": "游戏内编辑模式",
+      "group": "交互编辑",
+      "default": {
+        "key": 121,
+        "control": false,
+        "alt": false,
+        "shift": false
+      }
+    },
+    {
+      "key": "all",
+      "type": "checkbox",
+      "label": "【整层】半透明挂件全隐藏",
+      "group": "小玉桃兔绮乐 · 整体",
+      "default": false
+    },
+    {
+      "key": "ears_top",
+      "type": "checkbox",
+      "label": "上面两根长假兔耳（HairEar A）",
+      "group": "小玉桃兔绮乐 · 头发、耳朵和尾巴",
+      "default": false
+    },
+    {
+      "key": "ears_side",
+      "type": "checkbox",
+      "label": "两侧粉色真兔耳（HairEar B / C）",
+      "group": "小玉桃兔绮乐 · 头发、耳朵和尾巴",
+      "default": false
+    },
+    {
+      "key": "tail",
+      "type": "checkbox",
+      "label": "兔子尾巴（HipsTail / MidTailWeiba）",
+      "group": "小玉桃兔绮乐 · 头发、耳朵和尾巴",
+      "default": false
+    },
+    {
+      "key": "hairback",
+      "type": "checkbox",
+      "label": "后发飘带（HairBack）",
+      "group": "小玉桃兔绮乐 · 头发、耳朵和尾巴",
+      "default": false
+    },
+    {
+      "key": "hairfront",
+      "type": "checkbox",
+      "label": "前发飘带（HairFront）",
+      "group": "小玉桃兔绮乐 · 头发、耳朵和尾巴",
+      "default": false
+    },
+    {
+      "key": "ribbon_a",
+      "type": "checkbox",
+      "label": "腰侧飘带 A",
+      "group": "小玉桃兔绮乐 · 飘带",
+      "default": false
+    },
+    {
+      "key": "ribbon_bc",
+      "type": "checkbox",
+      "label": "腰后飘带 B / C",
+      "group": "小玉桃兔绮乐 · 飘带",
+      "default": false
+    },
+    {
+      "key": "ribbon_defg",
+      "type": "checkbox",
+      "label": "胸前背后飘带 D/E/F/G",
+      "group": "小玉桃兔绮乐 · 飘带",
+      "default": false
+    },
+    {
+      "key": "ribbon_h",
+      "type": "checkbox",
+      "label": "荷叶边 H（32 根那组）",
+      "group": "小玉桃兔绮乐 · 飘带",
+      "default": false
+    },
+    {
+      "key": "ribbon_arm",
+      "type": "checkbox",
+      "label": "袖口飘带（ArmRibbon）",
+      "group": "小玉桃兔绮乐 · 飘带",
+      "default": false
+    },
+    {
+      "key": "midribbon",
+      "type": "checkbox",
+      "label": "主飘带（腰后 B/C 交汇处）",
+      "group": "小玉桃兔绮乐 · 飘带",
+      "default": false
+    },
+    {
+      "key": "shoes",
+      "type": "checkbox",
+      "label": "鞋饰（ClothShoes）",
+      "group": "小玉桃兔绮乐 · 服装与饰品",
+      "default": false
+    },
+    {
+      "key": "head_deco",
+      "type": "checkbox",
+      "label": "头饰（绒毛球/金属花饰）",
+      "group": "小玉桃兔绮乐 · 服装与饰品",
+      "default": false
+    },
+    {
+      "key": "neck_deco",
+      "type": "checkbox",
+      "label": "颈部装饰（Neck）",
+      "group": "小玉桃兔绮乐 · 服装与饰品",
+      "default": false
+    },
+    {
+      "key": "waist_hips",
+      "type": "checkbox",
+      "label": "腰部① 髋部一圈（Hips）",
+      "group": "小玉桃兔绮乐 · 服装与饰品",
+      "default": false
+    },
+    {
+      "key": "waist_low",
+      "type": "checkbox",
+      "label": "腰部② 腹部（LowerBack + Spine）",
+      "group": "小玉桃兔绮乐 · 服装与饰品",
+      "default": false
+    },
+    {
+      "key": "waist_breast",
+      "type": "checkbox",
+      "label": "腰部③ 胸部内侧（InnerBreast）",
+      "group": "小玉桃兔绮乐 · 服装与饰品",
+      "default": false
+    },
+    {
+      "key": "shoulder_deco",
+      "type": "checkbox",
+      "label": "肩部荷叶边（Shoulder）",
+      "group": "小玉桃兔绮乐 · 服装与饰品",
+      "default": false
+    },
+    {
+      "key": "foot_deco",
+      "type": "checkbox",
+      "label": "脚部装饰（ToeBase / Foot）",
+      "group": "小玉桃兔绮乐 · 服装与饰品",
+      "default": false
+    }
+  ],
+  "actions": [
+    {
+      "id": "editor_open",
+      "label": "游戏内点选编辑",
+      "values": {
+        "editor_action": "open"
+      }
+    },
+    {
+      "id": "editor_close",
+      "label": "退出编辑模式",
+      "save_fields": false,
+      "values": {
+        "editor_action": "close"
+      }
+    },
+    {
+      "id": "reset",
+      "label": "全部还原",
+      "save_fields": false,
+      "values": {
+        "all": "false",
+        "ears_top": "false",
+        "ears_side": "false",
+        "tail": "false",
+        "hairback": "false",
+        "hairfront": "false",
+        "ribbon_a": "false",
+        "ribbon_bc": "false",
+        "ribbon_defg": "false",
+        "ribbon_h": "false",
+        "ribbon_arm": "false",
+        "midribbon": "false",
+        "shoes": "false",
+        "head_deco": "false",
+        "neck_deco": "false",
+        "waist_hips": "false",
+        "waist_low": "false",
+        "waist_breast": "false",
+        "shoulder_deco": "false",
+        "foot_deco": "false",
+        "ears": "false",
+        "waist_deco": "false",
+        "waist_lowback": "false",
+        "waist_spine": "false"
+      }
+    }
+  ]
+}

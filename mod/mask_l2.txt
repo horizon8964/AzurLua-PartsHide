@@ -1,0 +1,20 @@
+#tri 3294
+ribbon_arm 
+midribbon 
+ribbon_h 
+ribbon_defg 2958-3293
+ribbon_bc 
+ribbon_a 
+shoes 
+foot_deco 
+ears_top 
+ears_side 
+hairback 
+hairfront 
+tail 2-549
+neck_deco 
+head_deco 0-1,550-2957
+waist_hips 
+waist_low 
+waist_breast 
+shoulder_deco 
